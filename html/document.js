@@ -3,7 +3,7 @@ const htmlEl = doc.documentElement;
 const { body, head } = doc;
 const createElement = n => doc.createElement(n);
 const createImage = _=> new Image();
-const addEvent = (el,ev,cb) => el[`on${ev}`] = cb;// 元素.addEventListener(事件,cb);
+const addEvent = (el,ev,cb) => el[`on${ev}`] = cb;// element.addEventListener(event,cb);
 const getRect = el => el.getBoundingClientRect();
 const $ = (s,el=doc) => el.querySelector(s);
 const setlevelEl = $('.set-level');
@@ -91,7 +91,7 @@ const stat = _=>{
     const score = getLevels().reduce((all, a) => {
         return +all + (+a||0);
       }, 0);
-    scoreEl.innerHTML = `分数: ${score}`;
+    scoreEl.innerHTML = `Score: ${score}`;
 }
 addEvent(setlevelEl,'click',e=>{
     e.stopPropagation();
@@ -183,7 +183,7 @@ const saveImage = _=>{
             outputImageStyle.display = '';
 
             setTimeout(_=>{
-                saveFile(url,`[神奇海螺][全球制霸]${generateName()}.png`);
+                saveFile(url,`[World Travel Tracker]${generateName()}.png`);
                 htmlEl.removeAttribute('data-running');
             },50)
             

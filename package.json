@@ -1,7 +1,7 @@
 {
   "name": "world-ex",
   "version": "0.0.2",
-  "description": "全球制霸生成器",
+  "description": "World Travel Tracker - Mark Countries You've Visited",
   "main": "html/index.html",
   "scripts": {
     "build": "node generate-font-slice.js;node build.js"
